@@ -1,6 +1,6 @@
 # High-Level Expansion Review
 
-- Updated: 2026-11-29T16:12:52+00:00
+- Updated: 2026-11-30T20:11:15+00:00
 - Sources scanned: 5
 - Accepted teams: 4
 - Rejected teams: 1
