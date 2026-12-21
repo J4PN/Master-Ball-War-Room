@@ -4,5 +4,5 @@
 - Prior runs reused: 120
 - Persistent shells retained: 220
 - Rain diversity penalty: 0.0
-- Sun support bonus: 0.0993
+- Sun support bonus: 0.0992
 - Weather example: Pelipper:rain vs Mega Charizard Y:sun => sun
